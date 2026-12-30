@@ -1,0 +1,6 @@
+WhatsApp=+502 3752 3437
+30 DIAS=$15
+90 DIAS=$35
+1 ANO=$65
+PERMANENTE=$195
+PANEL=https://panel.panel-bitrocker.workers.dev
